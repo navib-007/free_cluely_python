@@ -1,0 +1,35 @@
+# Free Cluely Python - Dependencies
+# Install: pip install -r requirements.txt
+
+# UI Framework
+PyQt6>=6.6.0
+
+# AI Providers
+google-generativeai>=0.8.0
+httpx>=0.27.0
+
+# Screenshot capture (fastest option)
+mss>=9.0.0
+
+# Global keyboard hotkeys
+keyboard>=0.13.5
+
+# System tray icon
+pystray>=0.19.5
+
+# Image processing
+Pillow>=10.0.0
+
+# Audio recording & processing
+sounddevice>=0.4.6
+soundfile>=0.12.0
+numpy>=1.24.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Windows-specific (screen share invisibility)
+pywin32>=306; sys_platform == "win32"
+
+# Build tool (optional, for creating .exe)
+# pyinstaller>=6.0.0

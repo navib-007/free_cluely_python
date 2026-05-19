@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+__init__.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Screenshots & temp files
+screenshots/
+temp/
+*.png
+*.jpg
+!assets/*.png
+!assets/*.ico
+
+# PyInstaller
+*.spec
+
+# Logs
+*.log
